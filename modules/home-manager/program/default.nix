@@ -1,4 +1,4 @@
-{pkgs, ...} :
+{pkgs, config, ...} :
 
 {
   home.sessionVariables = {
@@ -10,9 +10,8 @@
 
   home.packages = with pkgs; [
     lazygit
-
   ];
-  
+
   home.sessionPath = [
     "${config.home.homeDirectory}/.npm-global/bin"
   ];

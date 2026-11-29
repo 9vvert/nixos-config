@@ -1,6 +1,9 @@
 patch:
+  __include: rime_ice_suggestion:/
   schema_list:
+    - schema: rime_ice
     - schema: terra_pinyin
+  menu/page_size: 9
   ascii_composer/switch_key:
     Caps_Lock: clear
     Control_L: noop

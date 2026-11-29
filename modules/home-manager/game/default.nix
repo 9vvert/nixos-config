@@ -21,5 +21,8 @@
 
     # emulator
     snes9x
+
+    #
+    mindustry
   ];
 }

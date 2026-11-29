@@ -13,9 +13,13 @@
       fcitx5.waylandFrontend = true;
       fcitx5.addons = with pkgs; [
         # fcitx5-gtk
-        fcitx5-rime
+        (fcitx5-rime.override {
+          rimeDataPkgs = [
+            rime-data
+            rime-ice
+          ];
+        })
         qt6Packages.fcitx5-configtool
-        fcitx5-rime
 
         fcitx5-nord 
         fcitx5-rose-pine

@@ -15,5 +15,6 @@
     ./develop
     ./office
     ./misc
+    ./web
   ];
 }

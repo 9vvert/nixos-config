@@ -7,6 +7,12 @@
     # nixpkgs.url = "git+https://mirrors.tuna.tsinghua.edu.cn/git/nixpkgs.git?ref=nixos-26.05&shallow=1";
     
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
+
+    nur = {
+      url = "github:nix-community/NUR";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     quickshell = {
       # add ?ref=<tag> to track a tag
       url = "git+https://git.outfoxxed.me/outfoxxed/quickshell";
@@ -66,6 +72,7 @@
     codex-cli-nix,
     nixvim,
     sops-nix,
+    nur,
     ... 
   }@inputs: let
     systems = [
@@ -109,8 +116,7 @@
         modules = [
           # > Our main nixos configuration file <
           ./nixos/configuration.nix
-          # inputs.daeuniverse.nixosModules.dae
-
+          nur.modules.nixos.default
           sops-nix.nixosModules.sops
         ];
       };
@@ -130,9 +136,7 @@
         modules = [
           # > Our main home-manager configuration file <
           ./home-manager/home.nix
-          # Standalone Home Manager needs sops-nix's Home Manager module.
-          # The NixOS module references `config.system`, which does not exist
-          # in a standalone Home Manager evaluation.
+          nur.modules.homeManager.default
           sops-nix.homeManagerModules.sops
           
         ];

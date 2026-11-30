@@ -3,6 +3,7 @@
   imports = [
     ./cxx.nix
     ./data.nix
+    ./go.nix
     ./java.nix
     ./lua.nix
     ./nix.nix

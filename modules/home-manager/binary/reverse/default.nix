@@ -18,5 +18,11 @@
     # wasm
     wabt
     wasm-tools
+
+    # frida
+    frida-tools
+
+    # 
+    jadx
   ];
 }

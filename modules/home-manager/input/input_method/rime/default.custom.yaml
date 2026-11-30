@@ -3,6 +3,8 @@ patch:
   schema_list:
     - schema: rime_ice
     - schema: terra_pinyin
+  # Start new sessions with the first schema, regardless of the last-used one.
+  switcher/fix_schema_list_order: true
   menu/page_size: 9
   ascii_composer/switch_key:
     Caps_Lock: clear

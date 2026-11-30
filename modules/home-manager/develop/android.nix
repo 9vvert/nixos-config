@@ -5,6 +5,9 @@
     androidsdk
     android-tools
 
+    apksigcopier
+    apksigner
+
   ];
 
   # accept android-sdk-license

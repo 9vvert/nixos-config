@@ -12,6 +12,7 @@
 
     # emulator
     waydroid
+    nur.repos.ataraxiasjel.waydroid-script  # waydroid脚本，包括libhoudini兼容层、Magisk安装等.
 
   ];
 

@@ -5,6 +5,7 @@
     androidsdk
     android-tools
 
+    apktool
     apksigcopier
     apksigner
 

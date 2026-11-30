@@ -3,11 +3,15 @@
 {
   home.packages = with pkgs; [
     androidsdk
+    android-studio
     android-tools
 
     apktool
     apksigcopier
     apksigner
+
+    # emulator
+    waydroid
 
   ];
 

@@ -69,16 +69,16 @@
     };
 
     "XF86MonBrightnessUp".action.spawn = [
-      "brightnessctl"
-      "--class=backlight"
-      "set"
-      "+10%"
+      "noctalia"
+      "msg"
+      "brightness-up"
+      "10%"
     ];
     "XF86MonBrightnessDown".action.spawn = [
-      "brightnessctl"
-      "--class=backlight"
-      "set"
-      "10%-"
+      "noctalia"
+      "msg"
+      "brightness-down"
+      "10%"
     ];
 
     "Mod+O" = {

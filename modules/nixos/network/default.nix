@@ -8,6 +8,12 @@
   environment.systemPackages = with pkgs; [
     clash-verge-rev
     tailscale
+
+    # terminal browser
+    lynx
+    w3m
+    browsh
+    chawan
   ];
 
   networking = {

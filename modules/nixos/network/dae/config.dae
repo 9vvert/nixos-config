@@ -1,6 +1,6 @@
 global {
   # Bind to LAN and/or WAN as you want. Replace the interface name to your own.
-  # lan_interface: docker0
+  lan_interface: docker0, waydroid0
   wan_interface: auto
 
   log_level: debug

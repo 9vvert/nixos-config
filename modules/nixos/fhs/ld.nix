@@ -41,24 +41,23 @@
       systemd
       
       # My own additions
-      libXcomposite
-      libXtst
-      libXrandr
-      libXext
-      libX11
-      libXfixes
+      libxcomposite
+      libxtst
+      libxrandr
+      libxext
+      libx11
+      libxfixes
       libGL
       libva
       pipewire
       libxcb
-      libXdamage
+      libxdamage
       libxshmfence
-      libXxf86vm
+      libxxf86vm
       libelf
 
       # Required
       glib
-      gtk2
 
       # Inspired by steam
       # https://github.com/NixOS/nixpkgs/blob/master/pkgs/by-name/st/steam/package.nix#L36-L85
@@ -73,14 +72,13 @@
       # glibc_multi.bin # Seems to cause issue in ARM
       
       # # Without these it silently fails
-      libXinerama
-      libXcursor
-      libXrender
-      libXScrnSaver
-      libXi
-      libSM
-      libICE
-      gnome2.GConf
+      libxinerama
+      libxcursor
+      libxrender
+      libxscrnsaver
+      libxi
+      libsm
+      libice
       nspr
       nss
       cups
@@ -105,22 +103,21 @@
       # other issue: (Unity:377230): GLib-GIO-CRITICAL **: 21:09:04.706: g_dbus_proxy_call_sync_internal: assertion 'G_IS_DBUS_PROXY (proxy)' failed
       
       # Verified games requirements
-      libXt
-      libXmu
+      libxt
+      libxmu
       libogg
       libvorbis
       SDL
       SDL2_image
       glew_1_10
       libidn
-      tbb
+      onetbb
       
       # Other things from runtime
       flac
       freeglut
       libjpeg
       libpng
-      libpng12
       libsamplerate
       libmikmod
       libtheora
@@ -132,15 +129,12 @@
       SDL_mixer
       SDL2_ttf
       SDL2_mixer
-      libappindicator-gtk2
-      libdbusmenu-gtk2
-      libindicator-gtk2
       libcaca
       libcanberra
       libgcrypt
       libvpx
       librsvg
-      libXft
+      libxft
       libvdpau
       # ...
       # Some more libraries that I needed to run programs
@@ -186,11 +180,11 @@
       libpulseaudio
       krb5
       libxcb-cursor
-      xcbutilwm
-      xcbutil
-      xcbutilimage
-      xcbutilkeysyms
-      xcbutilrenderutil
+      libxcb-wm
+      libxcb-util
+      libxcb-image
+      libxcb-keysyms
+      libxcb-render-util
       
     ];
   };  

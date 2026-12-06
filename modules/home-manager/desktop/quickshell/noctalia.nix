@@ -38,6 +38,9 @@ in {
   programs.noctalia = {
     enable = true;
     settings = {
+      # Keep the panel backlight on when brightness is lowered to the minimum.
+      brightness.minimum_brightness = 0.01;
+
       plugins = {
         enabled = [
           "9vvert/proxy-manager"

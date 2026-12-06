@@ -3,7 +3,8 @@
 
   inputs = {
     nixpkgs25_11.url = "github:NixOS/nixpkgs/nixos-25.11";
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    # nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     # nixpkgs.url = "git+https://mirrors.tuna.tsinghua.edu.cn/git/nixpkgs.git?ref=nixos-26.05&shallow=1";
     
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
@@ -52,7 +53,7 @@
     };
     
     home-manager = {
-          url = "github:nix-community/home-manager/release-26.05";
+          url = "github:nix-community/home-manager/master";
             # The `follows` keyword in inputs is used for inheritance.
             # Here, `inputs.nixpkgs` of home-manager is kept consistent with
             # the `inputs.nixpkgs` of the current flake,

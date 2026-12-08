@@ -1,6 +1,10 @@
 {pkgs, inputs, ...}:
 
 {
+  imports = [
+    ./develop.nix
+  ];
+
   home.packages = with pkgs; [
     # classic roguelike
     nethack
